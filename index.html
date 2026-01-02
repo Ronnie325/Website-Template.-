@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium webshop - Ontdek onze exclusieve collectie van hoogwaardige producten">
+    <title>Premium Shop - Jouw Online Winkel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="main-header">
+        <nav class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="logo">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">PremiumShop</span>
+                </a>
+            </div>
+            
+            <div class="nav-center">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#products" class="nav-link">Producten</a></li>
+                    <li><a href="#categories" class="nav-link">Categorieën</a></li>
+                    <li><a href="#deals" class="nav-link">Deals</a></li>
+                    <li><a href="#about" class="nav-link">Over Ons</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-right">
+                <button class="search-btn" id="search-toggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="cart-btn" id="cart-toggle" aria-label="Shopping Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="user-btn" aria-label="User Account">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        
+        <div class="search-overlay" id="search-overlay">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Zoek naar producten..." id="search-input">
+                <button class="search-close" id="search-close">✕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Nieuw Seizoen 2026</div>
+            <h1 class="hero-title">Ontdek Exclusieve Stijl</h1>
+            <p class="hero-subtitle">Luxe collectie met up to 50% korting op geselecteerde items</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary">Shop Nu</button>
+                <button class="btn btn-secondary">Bekijk Collectie</button>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Shop per Categorie</h2>
+                <p class="section-subtitle">Vind precies wat je zoekt</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image"><div class="category-icon">📱</div></div>
+                    <h3 class="category-name">Electronica</h3>
+                    <p class="category-count">150+ producten</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"><div class="category-icon">👔</div></div>
+                    <h3 class="category-name">Mode</h3>
+                    <p class="category-count">320+ producten</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"><div class="category-icon">🏠</div></div>
+                    <h3 class="category-name">Wonen</h3>
+                    <p class="category-count">200+ producten</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"><div class="category-icon">💄</div></div>
+                    <h3 class="category-name">Beauty</h3>
+                    <p class="category-count">180+ producten</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"><div class="category-icon">⚽</div></div>
+                    <h3 class="category-name">Sport</h3>
+                    <p class="category-count">140+ producten</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"><div class="category-icon">📚</div></div>
+                    <h3 class="category-name">Boeken</h3>
+                    <p class="category-count">90+ producten</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending Producten</h2>
+                <p class="section-subtitle">Onze meest populaire items</p>
+            </div>
+            
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Alle</button>
+                <button class="filter-btn" data-filter="new">Nieuw</button>
+                <button class="filter-btn" data-filter="sale">Sale</button>
+                <button class="filter-btn" data-filter="popular">Populair</button>
+            </div>
+            
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner" id="deals">
+        <div class="promo-content">
+            <div class="promo-badge">Exclusieve Deal</div>
+            <h2 class="promo-title">Winter Sale tot 60% Korting</h2>
+            <p class="promo-text">Alleen dit weekend - Mis het niet!</p>
+            <button class="btn btn-primary">Shop Nu</button>
+        </div>
+        <div class="promo-visual">
+            <div class="promo-circle"></div>
+            <div class="promo-circle"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">PremiumShop</span>
+                    </div>
+                    <p class="footer-desc">Jouw nummer één bestemming voor premium producten en uitstekende service.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="Instagram">i</a>
+                        <a href="#" class="social-link" aria-label="Twitter">t</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Alle Producten</a></li>
+                        <li><a href="#">Nieuw Binnen</a></li>
+                        <li><a href="#">Sale Items</a></li>
+                        <li><a href="#">Bestsellers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Verzending</a></li>
+                        <li><a href="#">Retourneren</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Nieuwsbrief</h4>
+                    <p class="newsletter-text">Ontvang exclusieve aanbiedingen en updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Jouw e-mailadres" class="newsletter-input" required>
+                        <button type="submit" class="newsletter-btn">Aanmelden</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 PremiumShop. Alle rechten voorbehouden.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Voorwaarden</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Winkelwagen</h3>
+            <button class="cart-close" id="cart-close">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <p>Je winkelwagen is leeg</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Totaal:</span>
+                <span class="cart-total-amount">€0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block">Afrekenen</button>
+        </div>
+    </div>
+    
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
